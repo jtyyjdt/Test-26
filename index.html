@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<meta
+http-equiv="X-UA-Compatible"
+content="IE=edge">
+
+<meta
+name="theme-color"
+content="#ff4f93">
+
+<meta
+name="description"
+content="Happy Birthday My Love ❤️">
+
+<meta
+name="color-scheme"
+content="dark">
+
+<title>
+
+K & K ❤️ Forever
+
+</title>
+
+<!-- Google Fonts -->
+
+<link
+rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link
+rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Great+Vibes&family=Cinzel:wght@400;600;700&display=swap"
+rel="stylesheet">
+
+<!-- Main CSS -->
+
+<link
+rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<!-- =========================================
+BACKGROUND ENGINE
+========================================= -->
+
+<div id="backgroundEngine">
+
+<div id="auroraLayer"></div>
+
+<canvas id="starCanvas"></canvas>
+
+<canvas id="particleCanvas"></canvas>
+
+<canvas id="effectCanvas"></canvas>
+
+<div id="floatingHearts"></div>
+
+<div id="floatingSparkles"></div>
+
+<div id="floatingGlow"></div>
+
+<div id="shootingStars"></div>
+
+</div>
+
+<!-- =========================================
+LOADER
+========================================= -->
+
+<div id="loader">
+
+<div class="loaderContainer">
+
+<div class="loaderLogo">
+
+❤️
+
+</div>
+
+<h1>
+
+K & K
+
+</h1>
+
+<p>
+
+Preparing Something Magical...
+
+</p>
+
+<div class="loaderBar">
+
+<div id="loaderFill"></div>
+
+</div>
+
+<div id="loaderPercent">
+
+0%
+
+</div>
+
+</div>
+
+</div>
+
+<!-- =========================================
+MAIN APPLICATION
+========================================= -->
+<div id="cinematicIntro">
+
+<div class="introBackground"></div>
+
+<div class="introText">
+
+Made With ❤️
+
+<br>
+
+For
+
+<br>
+
+Bubu
+
+</div>
+
+</div>
+
+<div
+id="app"
+style="display:none;">
+
+<!-- =========================================
+WELCOME PAGE
+========================================= -->
+
+<section
+class="screen active"
+id="welcomeScreen">
+
+<div class="glassCard">
+
+<div class="welcomeBadge">
+
+For Someone Very Special ❤️
+
+</div>
+
+<h1 class="welcomeTitle">
+
+Happy Birthday
+
+</h1>
+
+<h2 class="welcomeName">
+
+My Love
+
+</h2>
+
+<p class="welcomeText">
+
+This isn't just a website.
+
+It's every feeling...
+
+every smile...
+
+every memory...
+
+that I wanted to keep forever.
+
+</p>
+
+<button
+class="primaryButton"
+data-next="heroScreen">
+
+A Little Surprise Is Waiting ✨
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================================
+HERO PAGE
+========================================= -->
+
+<section
+class="screen"
+id="heroScreen">
+
+<div class="glassCard">
+
+<div class="heroTag">
+Made With Love ❤️
+</div>
+
+<h1 class="heroHeading">
+Happy Birthday
+</h1>
+
+<h2 class="heroSubHeading">
+To The Most Beautiful Girl
+</h2>
+
+<p class="heroDescription">
+
+Today is all about you.
+
+Your smile.
+
+Your happiness.
+
+And every beautiful moment
+
+that makes you...
+
+you.
+
+</p>
+
+<!-- LOVE PANEL -->
+
+<div class="lovePanel">
+
+<h3 class="loveTitle">
+Our Love Meter ❤️
+</h3>
+
+<div class="loveMeter">
+<div id="loveMeterFill"></div>
+</div>
+
+<div id="loveMeterText">
+0%
+</div>
+
+</div>
+
+<!-- RELATIONSHIP PANEL -->
+
+<div class="relationshipPanel">
+
+<h3>
+Together Since ❤️
+</h3>
+
+<div id="relationshipCounter">
+
+Loading...
+
+</div>
+
+</div>
+
+<!-- BUTTONS -->
+
+<div class="heroButtons">
+
+<button
+class="primaryButton"
+data-next="journeyScreen">
+
+Let's Begin Our Story 🌙
+
+</button>
+
+<button id="musicButton">
+
+🎵
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================================
+JOURNEY PAGE
+========================================= -->
+
+<section
+class="screen"
+id="journeyScreen">
+
+<div class="glassCard">
+
+<div class="sectionBadge">
+
+Our Journey ❤️
+
+</div>
+
+<h2>
+
+Every Beautiful Story
+Has A Beginning
+
+</h2>
+
+<p id="journeyText">
+
+The day our paths crossed,
+life quietly started becoming
+more beautiful.
+
+I never knew someone
+could become so important
+without even realizing it.
+
+Every conversation,
+every smile,
+every little memory...
+
+slowly became
+my favourite part of the day.
+
+And today...
+
+I'm just thankful
+that destiny introduced me
+to someone as wonderful as you.
+
+</p>
+
+<button
+class="primaryButton"
+data-next="letterScreen">
+
+There's Something
+I've Always Wanted To Say 💌
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================================
+LETTER PAGE
+========================================= -->
+
+<section
+class="screen"
+id="letterScreen">
+
+<div class="glassCard">
+
+<div class="sectionBadge">
+
+Birthday Letter ❤️
+
+</div>
+
+<h2>
+
+A Letter
+Written From My Heart
+
+</h2>
+
+<div id="letterExperience">
+
+<div id="letterEnvelope">
+
+<div class="envelopeShadow"></div>
+
+<div class="envelopeBack"></div>
+
+<div class="envelopeLetter">
+
+<div class="letterPaper">
+
+<div id="letterContainer">
+
+<p>
+
+Happy Birthday,
+my love.
+
+Today isn't just another day.
+
+It's the day
+someone incredibly special
+came into this world.
+
+Thank you
+for every smile,
+every laugh,
+every moment,
+and every memory
+you've given me.
+
+You make ordinary days
+feel extraordinary.
+
+No matter what happens,
+
+I'll always wish
+for your happiness,
+your success,
+and that beautiful smile
+which brightens everything.
+
+I hope this birthday
+becomes one of
+your happiest memories.
+
+Happy Birthday,
+once again.
+
+❤️
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="envelopeFront"></div>
+
+<div class="envelopeFlap"></div>
+
+</div>
+
+<button
+id="openLetterButton"
+class="primaryButton">
+
+Open My Letter ❤️
+
+</button>
+
+</div>
+
+<button
+class="primaryButton"
+data-next="reasonsScreen">
+
+The Little Things
+I Love About You 🌸
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================================
+REASONS PAGE
+========================================= -->
+
+<section
+class="screen"
+id="reasonsScreen">
+
+<div class="glassCard">
+
+<div class="sectionBadge">
+
+Reasons ❤️
+
+</div>
+
+<h2>
+
+Why You're
+So Special To Me
+
+</h2>
+
+<ul id="reasonsList">
+
+<li>Your smile.</li>
+
+<li>Your kindness.</li>
+
+<li>Your caring heart.</li>
+
+<li>Your beautiful personality.</li>
+
+<li>The happiness you bring.</li>
+
+<li>The way you make life brighter.</li>
+
+<li>Your cute little habits.</li>
+
+<li>Simply... because you're you.</li>
+
+</ul>
+
+<button
+class="primaryButton"
+data-next="promiseScreen">
+
+Some Promises
+For Forever 🤍
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================================
+PROMISE PAGE
+========================================= -->
+
+<section
+class="screen"
+id="promiseScreen">
+
+<div class="glassCard">
+
+<div class="sectionBadge">
+
+Forever 🤍
+
+</div>
+
+<h2>
+
+Promises
+I'll Always Keep
+
+</h2>
+
+<div id="promiseContainer">
+
+<p>
+
+I'll always respect you.
+
+I'll always support you.
+
+I'll always celebrate
+your victories.
+
+I'll always stand beside you
+during difficult times.
+
+And no matter
+where life takes us...
+
+You'll always
+have a special place
+in my heart.
+
+❤️
+
+</p>
+
+</div>
+
+<button
+class="primaryButton"
+data-next="giftScreen">
+
+Your Birthday Surprise
+Is Waiting 🎁
+
+</button>
+
+</div>
+
+</section>
+<!-- =========================================
+GIFT PAGE
+========================================= -->
+
+<section
+class="screen"
+id="giftScreen">
+
+<div class="glassCard">
+
+<div class="sectionBadge">
+
+Birthday Surprise 🎁
+
+</div>
+
+<h2>
+
+A Little Gift
+Made With Love
+
+</h2>
+
+<div id="giftExperience">
+
+<div id="giftBox">
+
+<div class="giftGlow"></div>
+
+<div class="giftLid"></div>
+
+<div class="giftRibbonVertical"></div>
+
+<div class="giftRibbonHorizontal"></div>
+
+<div class="giftBody"></div>
+
+<div class="giftMessage">
+
+❤️ Happy Birthday My Love ❤️
+
+</div>
+
+</div>
+
+<button
+id="openGiftButton"
+class="primaryButton">
+
+Open Your Gift 🎁
+
+</button>
+
+</div>
+
+<p>
+
+Sometimes
+the smallest gifts
+carry the biggest feelings.
+
+</p>
+
+<button
+class="primaryButton"
+data-next="cakeScreen">
+
+Let's Celebrate
+Your Day 🎂
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================================
+CAKE PAGE
+========================================= -->
+
+<section
+class="screen"
+id="cakeScreen">
+
+<div class="glassCard">
+
+<div class="sectionBadge">
+
+Birthday Cake 🎂
+
+</div>
+
+<h2>
+
+Make A Wish
+
+</h2>
+
+<div id="cakeExperience">
+
+<div id="birthdayCake">
+
+<div class="cakeShadow"></div>
+
+<div class="cakeBase"></div>
+
+<div class="cakeCream"></div>
+
+<div class="cakeTop"></div>
+
+<div class="cakeCandle">
+
+<div class="candleFlame"></div>
+
+</div>
+
+<div id="wishGranted">
+
+✨ Wish Granted ❤️ ✨
+
+</div>
+
+</div>
+
+<button
+id="blowCandleButton"
+class="primaryButton">
+
+Blow The Candle 🕯️
+
+</button>
+
+</div>
+
+<p>
+
+Close your eyes...
+
+Smile...
+
+And make
+the happiest wish.
+
+✨
+
+</p>
+
+<button
+class="primaryButton"
+data-next="dreamScreen">
+
+A Future
+I Dream With You 🌙
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================================
+FUTURE PAGE
+========================================= -->
+
+<section
+class="screen"
+id="dreamScreen">
+
+<div class="glassCard">
+
+<div class="sectionBadge">
+
+Future Dreams 🌙
+
+</div>
+
+<h2>
+
+My Favourite Future
+Always Includes You
+
+</h2>
+
+<p>
+
+More laughter.
+
+More memories.
+
+More birthdays.
+
+More happiness.
+
+And countless beautiful moments
+together.
+
+❤️
+
+</p>
+
+<button
+class="primaryButton"
+data-next="capsuleScreen">
+
+One Last Memory 📦
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================================
+TIME CAPSULE
+========================================= -->
+
+<section
+class="screen"
+id="capsuleScreen">
+
+<div class="glassCard">
+
+<div class="sectionBadge">
+
+Time Capsule 📦
+
+</div>
+
+<h2>
+
+If You Read This
+Years Later...
+
+</h2>
+
+<p>
+
+I hope
+you're smiling.
+
+I hope
+life has been kind to you.
+
+And I hope
+this little website
+still reminds you
+
+how special
+you've always been.
+
+❤️
+
+</p>
+
+<button
+class="primaryButton"
+data-next="endingScreen">
+
+One Last Thing... ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =========================================
+ENDING PAGE
+========================================= -->
+
+<section
+class="screen"
+id="endingScreen">
+
+<div class="glassCard endingCard">
+
+<h1>
+
+Happy Birthday ❤️
+
+</h1>
+
+<h2>
+
+Thank You
+For Existing
+
+</h2>
+
+<p>
+
+Happy Birthday Bubu ❤️
+
+You are the most beautiful
+part of my life.
+
+Thank you
+for every smile,
+every memory,
+every moment.
+
+I hope this birthday
+becomes one of your happiest
+memories.
+
+I love you forever.
+
+❤️
+
+</p>
+
+<div class="endingButtons">
+
+<button
+id="restartJourney">
+
+Relive Our Story ✨
+
+</button>
+
+<button
+id="musicReplay">
+
+Play Our Melody 🎵
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<!-- =========================================
+PAGE TRANSITION
+========================================= -->
+
+<div id="pageTransition">
+
+<div class="transitionBlur"></div>
+
+<div class="transitionGlow"></div>
+
+<div class="transitionHeart">
+
+❤️
+
+</div>
+
+</div>
+
+<!-- =========================================
+BACKGROUND MUSIC
+========================================= -->
+
+<audio
+id="bgMusic"
+src="music.mp3"
+loop
+preload="auto"
+playsinline>
+
+</audio>
+
+<!-- =========================================
+JAVASCRIPT
+========================================= -->
+
+<script
+src="script.js">
+
+</script>
+
+</body>
+
+</html>
